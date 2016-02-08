@@ -3,3 +3,5 @@
 /rel
 erl_crash.dump
 *.ez
+config.bat
+node_modules
